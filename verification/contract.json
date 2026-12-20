@@ -1,0 +1,8 @@
+{
+  "scope": "3-变量 2-CNF/3-CNF 精确布尔可满足性（SAT）求解器，搜索满足所有子句的真值指派并准确识别 UNSAT。",
+  "domain": "子句组合（含矛盾单位子句与可满足公式）共 24 组状态，验证返回指派满足每条子句。",
+  "mutant": [
+    "    if lit == 0 { return false; }",
+    "    if lit == 0 { return true; }"
+  ]
+}
