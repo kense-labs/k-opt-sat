@@ -1,7 +1,7 @@
 namespace opt_sat;
 
 import std;
-import .internal.core;
+import .internal.opt_sat_core;
 
 struct SatResult {
     ok:         bool = false,
@@ -17,7 +17,7 @@ fn sat_diagnostic(rc: i64) -> const u8[:] {
 
 fn eval_lit_checked(lit: i64, assign: i64) -> bool {
     if lit == 0 { return false; }
-    return core::eval_lit(lit, assign);
+    return opt_sat_core::eval_lit(lit, assign);
 }
 
 // Each clause has 2 literals in {-3,-2,-1,0,1,2,3}; 0 means empty literal slot

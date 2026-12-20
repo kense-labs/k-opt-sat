@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_sat_core;
 
 import std;
 
