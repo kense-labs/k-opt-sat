@@ -1,6 +1,6 @@
 package {
     name = "opt_sat"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1668 K 布尔满足求解 (科学计算与智能 / 优化与决策)"
