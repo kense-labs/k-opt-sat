@@ -1,6 +1,6 @@
 # k-opt-sat
 
-K1668 · 布尔满足求解 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1668 · 布尔满足求解 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 3-变量 2-CNF/3-CNF 精确布尔可满足性（SAT）求解器，搜索满足所有子句的真值指派并准确识别 UNSAT。
 
@@ -11,7 +11,7 @@ K1668 · 布尔满足求解 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_sat;`：
 
 ```sh
-k add kense-labs/k-opt-sat --version "^0.1.0"
+k add kense-labs/k-opt-sat --version "^0.1.1"
 k lock
 k audit
 ```
