@@ -9,19 +9,19 @@ struct SatResult {
     assignment: i64  = 0,
 }
 
-fn sat_diagnostic(rc: i64) -> const u8[:] {
+inline fn sat_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid clause dimensions or literal"; }
     return "unsatisfiable formula";
 }
 
-fn eval_lit_checked(lit: i64, assign: i64) -> bool {
+inline fn eval_lit_checked(lit: i64, assign: i64) -> bool {
     if lit == 0 { return false; }
     return opt_sat_core::eval_lit(lit, assign);
 }
 
 // Each clause has 2 literals in {-3,-2,-1,0,1,2,3}; 0 means empty literal slot
-fn satisfy(c_a: const i64[:], c_b: const i64[:], num_vars: i64) -> SatResult {
+inline fn satisfy(c_a: const i64[:], c_b: const i64[:], num_vars: i64) -> SatResult {
     let m = c_a.len;
     if num_vars < 1 || num_vars > 4 || m < 1 || c_b.len != m {
         return SatResult { ok: false, rc: 1, .. };
